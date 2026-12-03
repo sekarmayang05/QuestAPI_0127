@@ -1,5 +1,6 @@
 package com.example.praktikum9.apiservice
 
+import androidx.room.Query
 import com.example.praktikum9.modeldata.DataSiswa
 import retrofit2.http.Body
 import retrofit2.http.GET
@@ -13,4 +14,9 @@ interface ServiceApiSiswa {
     @POST("insertTM.php")
     suspend fun postSiswa(@Body dataSiswa: DataSiswa): retrofit2
     .Response<Void>
+
+    @GET("bacaTeman.php/{id}")
+    suspend fun getSatuSiswa(@Query("id") id: Int): DataSiswa
+
+
 }
