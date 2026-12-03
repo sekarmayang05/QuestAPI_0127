@@ -41,7 +41,6 @@ import com.example.praktikum9.viewmodel.PenyediaViewModel
 import com.example.praktikum9.viewmodel.StatusUIDetail
 import kotlinx.coroutines.launch
 
-
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun DetailSiswaScreen(
@@ -94,7 +93,6 @@ fun DetailSiswaScreen(
         )
     }
 }
-
 
 @Composable
 private fun BodyDetailDataSiswa(
@@ -209,4 +207,3 @@ private fun DeleteConfirmationDialog(
         }
     )
 }
-
